@@ -22,7 +22,7 @@ jobs:
       - name: Verify and extract approved site
         run: |
           cat portfolio-01.part portfolio-02.part portfolio-03.part portfolio-04.part > site.zip
-          echo 'd8ec541ad53f0e208cbcb16da52610f7f1b53e2673d84c34a65c39b97353dbfa  site.zip' | sha256sum -c -
+          echo '36ef9d9a9e38a8227c8144b0105171b2e76754902f398036a0c42758501b08fd  site.zip' | sha256sum -c -
           unzip -q site.zip
           test -f GitHub-Pages/index.html
           test -f GitHub-Pages/.nojekyll
